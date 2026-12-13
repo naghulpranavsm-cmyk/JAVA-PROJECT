@@ -38,4 +38,4 @@ Student records are stored in an ArrayList
 during program execution.
 
 ## Author
-Your Name
+M NAGHUL PRANAV
